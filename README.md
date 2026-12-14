@@ -35,10 +35,6 @@ Cada repetición se llevó a cabo en una rama develop distinta (develop, develop
 
 De todas formas, por si no fuese lo suficientemente claro, se ha indicado en los commits el comienzo de cada una de las repeticiones.
 
-## Clonación del repositorio
-El repositorio puede clonarse muy sencillamente dentro de IntelliJ, únicamente dirigiéndonos a la pestaña Git > Clone > Repository URL, e introduciendo el enlace del repositorio, si se tiene ya un proyecto abierto, o haciendo
-simplemente click en "Clone repository" en el menú de bienvenida.
-
 ## Repeticiones de la kata
 Las repeticiones, como se dijo previamente, se llevaron a cabo en ramas diferentes manteniendo la misma estructura base e introduciendo pequeñas variaciones en los orígenes de entrada y destinos de salida:
 - Repetición 1: InputStream desde un archivo .csv y desde una URL. Escritura en fichero y consola.
